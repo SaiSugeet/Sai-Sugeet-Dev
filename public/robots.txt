@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://saisugeet.vercel.app/sitemap.xml
